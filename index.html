@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#ffffff">
+<meta property="og:title" content="Google AI Plus Student Offer">
+<meta property="og:description" content="Explore the Google AI Plus student offer: 12 months at no cost for eligible students.">
+<meta property="og:type" content="website">
+<title>Google AI Plus Student Offer</title>
+<style>
+:root{--blue:#1769e8;--blue2:#0b57d0;--ink:#172033;--muted:#687386;--line:#e6ebf2;--bg:#f5f8fc;--green:#07864b}
+*{box-sizing:border-box} body{margin:0;background:var(--bg);color:var(--ink);font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif}
+.wrap{min-height:100vh;display:flex;align-items:center;justify-content:center;padding:24px}
+.shell{width:min(100%,520px);background:#fff;border:1px solid var(--line);border-radius:24px;box-shadow:0 18px 55px rgba(31,55,90,.09);padding:30px}
+.brand{display:flex;align-items:center;gap:10px;margin-bottom:25px;color:#526078;font-weight:700;font-size:13px;letter-spacing:.04em;text-transform:uppercase}
+.logo{width:34px;height:34px;border-radius:11px;background:#eaf2ff;color:var(--blue);display:grid;place-items:center;font-weight:900;font-size:17px}
+.progress{display:flex;gap:7px;margin:0 0 26px}.progress span{height:5px;flex:1;border-radius:8px;background:#e9edf4}.progress span.active{background:var(--blue)}
+.step{display:none}.step.active{display:block}
+.kicker{font-size:12px;font-weight:800;letter-spacing:.09em;color:var(--blue);text-transform:uppercase;margin:0 0 9px}
+h1{font-size:clamp(27px,6vw,36px);line-height:1.13;letter-spacing:-.04em;margin:0 0 12px}
+.sub{color:var(--muted);font-size:15px;line-height:1.6;margin:0 0 23px}
+.action{width:100%;display:flex;align-items:center;justify-content:center;gap:10px;padding:15px 18px;border:0;border-radius:14px;background:var(--blue);color:white;text-decoration:none;font-size:15px;font-weight:750;cursor:pointer;transition:.18s}
+.action:hover{background:var(--blue2);transform:translateY(-1px)}
+.secondary{background:#eef4ff;color:var(--blue);margin-top:10px}.secondary:hover{background:#e2edff}
+.note{font-size:12px;line-height:1.55;color:#8791a2;text-align:center;margin:17px 0 0}
+.stepnum{display:inline-grid;place-items:center;width:27px;height:27px;border-radius:50%;background:#eaf2ff;color:var(--blue);font-weight:800;margin-right:7px}
+.info-card{border:1px solid var(--line);border-radius:17px;padding:17px;margin:20px 0}
+.offer-image{width:100%;height:auto;display:block;border-radius:12px;border:1px solid #edf0f5}
+.benefits{display:grid;gap:13px;margin:18px 0}.benefit{display:flex;gap:11px;align-items:flex-start;font-size:14px;line-height:1.5}.check{color:var(--green);font-weight:900}
+.price{font-size:29px;font-weight:850;color:var(--green);letter-spacing:-.04em}.price small{font-size:14px;color:#526078;font-weight:650}
+.terms{font-size:12px;color:#7a8495;line-height:1.6;margin:14px 0}
+.footer{border-top:1px solid var(--line);padding-top:17px;margin-top:25px;text-align:center;color:#929bad;font-size:11px}
+.back{border:0;background:transparent;color:#718096;font-weight:650;padding:12px;cursor:pointer;width:100%;margin-top:5px}
+@media(max-width:480px){.wrap{padding:12px}.shell{padding:23px 19px;border-radius:20px}}
+</style>
+</head>
+<body>
+<main class="wrap">
+<section class="shell">
+  <div class="brand"><div class="logo">P</div> ParvesTechAi · Student offer</div>
+  <div class="progress" aria-label="Progress"><span id="p1" class="active"></span><span id="p2"></span><span id="p3"></span></div>
+
+  <section class="step active" id="step1">
+    <p class="kicker">Step 1 of 3</p>
+    <h1>Follow on X to continue</h1>
+    <p class="sub">Follow Parves on X, then come back here and tap Continue to move to the next step.</p>
+    <a class="action" href="https://x.com/parves075" target="_blank" rel="noopener noreferrer">Follow @parves075 on X ↗</a>
+    <button class="action secondary" onclick="go(2)">I’ve opened X · Continue</button>
+    <p class="note">This page does not verify whether you followed the account.</p>
+  </section>
+
+  <section class="step" id="step2">
+    <p class="kicker">Step 2 of 3</p>
+    <h1>Join the Telegram channel</h1>
+    <p class="sub">Join ParvesTechAi on Telegram, then return and continue to see the student offer details.</p>
+    <a class="action" href="https://t.me/ParvesTechAi" target="_blank" rel="noopener noreferrer">Join Telegram channel ↗</a>
+    <button class="action secondary" onclick="go(3)">I’ve opened Telegram · Continue</button>
+    <button class="back" onclick="go(1)">← Back</button>
+    <p class="note">This page does not verify channel membership.</p>
+  </section>
+
+  <section class="step" id="step3">
+    <p class="kicker">Student exclusive offer</p>
+    <h1>Google AI Plus at no cost for 12 months</h1>
+    <p class="sub">The supplied offer image lists 400 GB storage and a $0/month introductory price for 12 months.</p>
+    <div class="info-card">
+      <div class="price">$0<small>/mo for 12 months</small></div>
+      <p class="terms">The image states $4.99/month after the first 12 months. Cancel anytime. Eligibility and availability may vary; check the official Google offer page before subscribing.</p>
+      <img class="offer-image" src="google-ai-student-offer.png" alt="Google AI Plus university student offer showing 12 months at no cost and 400 GB storage">
+      <div class="benefits">
+        <div class="benefit"><span class="check">✓</span><span><b>Research and exam prep</b><br>More access in Gemini and Gemini Notebook to analyze class notes.</span></div>
+        <div class="benefit"><span class="check">✓</span><span><b>Writing help and career prep</b><br>Help with first drafts, arguments and refining ideas.</span></div>
+        <div class="benefit"><span class="check">✓</span><span><b>Effortless content creation</b><br>More access to Gemini image and video creation features listed in the offer.</span></div>
+        <div class="benefit"><span class="check">✓</span><span><b>400 GB storage</b><br>Storage for Google Photos, Drive and Gmail.</span></div>
+      </div>
+      <a class="action" href="https://one.google.com/ai-student" target="_blank" rel="noopener noreferrer">Check official Google offer ↗</a>
+    </div>
+    <button class="back" onclick="go(2)">← Back</button>
+    <p class="note">Offer details are based on the image provided. Confirm current eligibility, terms and pricing with Google.</p>
+  </section>
+  <div class="footer">Made by ParvesTechAi</div>
+</section>
+</main>
+<script>
+function go(n){
+  document.querySelectorAll('.step').forEach((el,i)=>el.classList.toggle('active',i===n-1));
+  for(let i=1;i<=3;i++) document.getElementById('p'+i).classList.toggle('active',i<=n);
+  window.scrollTo({top:0,behavior:'smooth'});
+}
+</script>
+</body>
+</html>
